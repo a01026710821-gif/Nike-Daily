@@ -2,7 +2,7 @@ name: Update NIKE Weekly News & Send Email
 
 on:
   schedule:
-        - cron: '53 20 * * 0' # 월요일 05:53 KST
+         - cron: '0 18 * * 0' # 매주 월요일 03:00 KST
   workflow_dispatch:
     inputs:
       send_email:
