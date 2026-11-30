@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stock": {
     "symbol": "NKE (NYSE)",
     "price": "$37.32",
@@ -31,18 +31,18 @@
   "insight": "한 주간 Google News에서 수집된 나이키 및 주요 경쟁사 분야별 브리핑입니다.",
   "summaries": {
     "PRODUCT": [
-      "마틴 로즈 x 나이키, 신작 스니커즈 ʻMR Trax SPʼ 공개",
       "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다",
-      "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다"
+      "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다",
+      "나이키 마인드 001, 초콜릿 브라운 노드를 장착한 '팔로미노' 출시"
     ],
     "BRAND": [
       "​나이키, 이대로 괜찮은가",
-      "쉐비 x 나이키 북 2 '라이트 초콜릿' IO9841-200 발매 정보",
+      "\"나이키인가, 쓰레기인가\"…전 품목 50% 할인에 난장판 된 매장",
       "나이키와 미시간 스테이트, 오랜 파트너십 8년 연장 발표"
     ],
     "SPORTS": [
       "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈",
-      "글로벌 시장 동향 및 수주/생산 관련 모니터링을 지속 진행합니다.",
+      "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대",
       "글로벌 시장 동향 및 수주/생산 관련 모니터링을 지속 진행합니다."
     ],
     "MARKET": [
@@ -68,11 +68,20 @@
     },
     {
       "cat": "BRAND",
-      "title": "쉐비 x 나이키 북 2 '라이트 초콜릿' IO9841-200 발매 정보 - Hypebeast.KR",
-      "summary": "쉐비 x 나이키 북 2 '라이트 초콜릿' IO9841-200 발매 정보 Hypebeast.KR",
+      "title": "\"나이키인가, 쓰레기인가\"…전 품목 50% 할인에 난장판 된 매장 - 파이낸셜뉴스",
+      "summary": "\"나이키인가, 쓰레기인가\"…전 품목 50% 할인에 난장판 된 매장 파이낸셜뉴스",
+      "source": "파이낸셜뉴스",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FTDdJWm5pUHBPSlhqU0tSN1pSLVpOUUh2S0J4NmQ1ajRyTnk4V1hNX2ZJVGk4Um1lOU9UMGNsaUdGd3dLaWJyb09zLWl3ZjVKa2VFcHVGXzRiQQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 - Hypebeast.KR",
+      "summary": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 Hypebeast.KR",
       "source": "Hypebeast.KR",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGZMQThmbzgyaXJHM0ZTYnBfcEQ2aEpwcjc5enF2dFdpRUVfTWN0STVHaXNPb3VsQlRNRl9peHY2WUtWN0NFUWtVQWJpSlVhVFdxSU5SenB4YjFUdXhiR0QyYllNMHlLSlpVMFVOeDdzOGM5V1p4YmhFWVJkbDlFUEl5Nkh1M2kxLVNNYnk4MA?oc=5",
+      "date": "Sat, 28 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWnRzdVNHNFV0UWFJSEstMktWMExjVzVTQjY1ZkR2TWdkVl9VVERkc2s0ZmNlemF0cjBhbmdUTFdRSFBnX3hBWS1nZktRRVlhdkp2OHJJTXNsenF5SzlJcmFyWVJFMExvRHJHZlNGZllEeVREV3RMSlZGbE1WQQ?oc=5",
       "image": ""
     },
     {
@@ -91,15 +100,6 @@
       "source": "매일신문",
       "date": "Fri, 27 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IQ05yaXhvOGl5WGNSWFRpWTl6bm0tMmNxN1BmdTdDaVdjZEFXSXIwQlNFdDYwVl85VTJhZHMxcmRpV2U0NjdIWE9iaHNrTWk2Q0ZvNTR2c1YtM19SQ19tQUdB?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "마틴 로즈 x 나이키, 신작 스니커즈 ʻMR Trax SPʼ 공개 - 아이즈매거진 | eyesmag",
-      "summary": "마틴 로즈 x 나이키, 신작 스니커즈 ʻMR Trax SPʼ 공개 아이즈매거진 | eyesmag",
-      "source": "아이즈매거진 | eyesmag",
-      "date": "Sat, 28 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JSlpOVjNTallGeEZiV1FGZkJGcjJ2OEh5c1dOanRGY29fd1NMTzloMXlCSTVuVy1uTlpmVkFoWGQ0NkNnT1hLV1N6WG14Q0dnRzNTa3hyQ3NMZDh1dXRXN0l4bEQ0N2tMb00tVl9qQkhBcGs?oc=5",
       "image": ""
     },
     {
@@ -131,6 +131,15 @@
     },
     {
       "cat": "BRAND",
+      "title": "“이게 나이키야, 쓰레장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 - 서울경제",
+      "summary": "“이게 나이키야, 쓰레장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 서울경제",
+      "source": "서울경제",
+      "date": "Sun, 29 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZWxObnBlRjhMb0JSN2Q5UG1ZZVNJM0RTckRpbWdhaHp0WUp2b2Q4ajVNWWY4anFXckpINEhIcUJncWVWcmNEdUUtQjJqTHhqWWfSAVNBVV95cUxPOVVnaFFsTllRdndXc2JuTVJfOWxydmg1RFZjWmNuR1dvbWtvQ29vdFY1Z1BHMC10QXZoRmQ2a19hMzJyNFVPR0M5TER4MTJGT1JLaw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
       "title": "[기자수첩] 구찌·에스티로더·나이키, 불황에 왜 더 흔들렸나 - 프라임경제",
       "summary": "[기자수첩] 구찌·에스티로더·나이키, 불황에 왜 더 흔들렸나 프라임경제",
       "source": "프라임경제",
@@ -139,12 +148,21 @@
       "image": ""
     },
     {
+      "cat": "MARKET",
+      "title": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' - 어패럴뉴스",
+      "summary": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' 어패럴뉴스",
+      "source": "어패럴뉴스",
+      "date": "Wed, 25 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVmxpakh5TXg0WmVnN2VnSVphSFR6dXV6Q1ZGQ0xURkRRRldqMVF1bF8tMHVlYkR0WHlIQzUweXFFNGN1OVREb2cwLXVsTVBJSFFFQ2QxQ3NBeUkwSTBPb19TUmJQWEk?oc=5",
+      "image": ""
+    },
+    {
       "cat": "PRODUCT",
-      "title": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 - Hypebeast.KR",
-      "summary": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 Hypebeast.KR",
+      "title": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 - Hypebeast.KR",
+      "summary": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 Hypebeast.KR",
       "source": "Hypebeast.KR",
-      "date": "Sat, 28 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWnRzdVNHNFV0UWFJSEstMktWMExjVzVTQjY1ZkR2TWdkVl9VVERkc2s0ZmNlemF0cjBhbmdUTFdRSFBnX3hBWS1nZktRRVlhdkp2OHJJTXNsenF5SzlJcmFyWVJFMExvRHJHZlNGZllEeVREV3RMSlZGbE1WQQ?oc=5",
+      "date": "Fri, 27 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VeTZJS0ktanUycVdmR1llVnl5YzdmV1gtcTByM2ZPUHhqNFA3V05KM05yeHJzT29qR0FGZnZjTEt1c2hVeGRkYUtWY29TdlpYN3h3Nmp4eTBpcThwTHltY0g3czBCQ1NBckZLeWFUU3pBc0tNd294eEZn?oc=5",
       "image": ""
     },
     {
@@ -163,15 +181,6 @@
       "source": "Hypebae",
       "date": "Wed, 25 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0piVlgxMV83UjJLODA2UDE0MWZGRkFDcGlFbUc5Zjl1TzU3RVhmdWNZTnVJeElGaVRrNTZPbG1tUWRtTjZvOVFuSUR0WkJIN0N1dzFOWjZkWFREX1VVT1JYak9raHRDT3luSlFueXY3MFVXbWNvTDY2VkdXai0wQXl1S1l6dTBfcjN6YmdZenRkX1BiM0daelA0bmgtRWxxUUE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 - Hypebeast.KR",
-      "summary": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VeTZJS0ktanUycVdmR1llVnl5YzdmV1gtcTByM2ZPUHhqNFA3V05KM05yeHJzT29qR0FGZnZjTEt1c2hVeGRkYUtWY29TdlpYN3h3Nmp4eTBpcThwTHltY0g3czBCQ1NBckZLeWFUU3pBc0tNd294eEZn?oc=5",
       "image": ""
     },
     {
@@ -203,15 +212,6 @@
     },
     {
       "cat": "BRAND",
-      "title": "나이키 오볼로 2.0 \"블랙/스텔스\", 샥스 R4의 룩을 리프트 힐로 가져오다 - Hypebeast.KR",
-      "summary": "나이키 오볼로 2.0 \"블랙/스텔스\", 샥스 R4의 룩을 리프트 힐로 가져오다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY3VyUU9mWV92bFc2N0syS1ptcWRwS3FUbHNCVEJELXE3QnZkY0o3R280ODNkM2IxZVp5RDc0dDI1cWdrbjRxdC1ZVU9Wd01MUDM5UDYzNEtFMnFWcDBMTzQwT0ZSNm5yMzlMMWpFUWh2bjhlNnBmU2dTWjg3VVNGQlVUcXg5bll5TXVhTWZsTTBKbVg5X1plQi1qZw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
       "title": "Cactus Plant Flea Market x Nike Flea 1 \"Barley\" 공식 이미지 - Hypebeast.KR",
       "summary": "Cactus Plant Flea Market x Nike Flea 1 \"Barley\" 공식 이미지 Hypebeast.KR",
       "source": "Hypebeast.KR",
@@ -229,39 +229,12 @@
       "image": ""
     },
     {
-      "cat": "PRODUCT",
-      "title": "대규모 '스우시' 절도: 나이키 스니커즈 노린 2,200만 달러 규모 열차 강도 사건으로 14명 기소 - Hypebeast.KR",
-      "summary": "대규모 '스우시' 절도: 나이키 스니커즈 노린 2,200만 달러 규모 열차 강도 사건으로 14명 기소 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObUM3X2UwdnVmNHMybFMwcFQ0cnlrWFM5Sml0Q3VKdzVjZUpSUWZ1azZOV3BLTHlUa2FHUjRhZnZXMVhxMUJsY0RTR2hNeWF6Nkg3SlZwX2hRczk4dDRwYzN3a0lJSWdBUkpaa2NDWjd6a3RIR2FwYmVYZ09lS04ySkdmYVRodjdwRHdzMjJESXFMLUJiS2hxQS1QdW1Fdm5JcndXWnlCWUc5V1prVHVhT29RTzkwZw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "MARKET",
-      "title": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' - 어패럴뉴스",
-      "summary": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' 어패럴뉴스",
-      "source": "어패럴뉴스",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVmxpakh5TXg0WmVnN2VnSVphSFR6dXV6Q1ZGQ0xURkRRRldqMVF1bF8tMHVlYkR0WHlIQzUweXFFNGN1OVREb2cwLXVsTVBJSFFFQ2QxQ3NBeUkwSTBPb19TUmJQWEk?oc=5",
-      "image": ""
-    },
-    {
       "cat": "SPORTS",
       "title": "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈 - SeattleN",
       "summary": "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈 SeattleN",
       "source": "SeattleN",
       "date": "Tue, 24 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSUk4RDdFRzd6UFVIZ3dSY2wya0RrakFxQklTZHJNWUVYMi1UZEtSMjVGMnlvNGZmckQwV01PZGNZUkhicXZBUGJR?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' - 네이트",
-      "summary": "\"반값 할인에 이성 잃었다\"…나이키 매장 '쑥대밭' 네이트",
-      "source": "네이트",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hQkNhM2t5eGlIWUtXZ1phOXVFaE9DZFhkcl83cHRNMDM0Nl9UVWRyYmxOdmdMUG9uaEc3d1JJWUtSckRhX2M1N2lzTWhVVldiUnVR?oc=5",
       "image": ""
     },
     {
@@ -289,6 +262,15 @@
       "source": "Chosunbiz",
       "date": "Tue, 24 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWdndG1oQXc4cjJaXy1JWFlrV3NjYy1OM0FfRElfV196bm1XS0JMUzY4cURUOWNDZHJxUjdSQXJ4UzFqM0ZQS0ZHSVlBR2R3d0tjWnNXSHBYRzlSSjdNN0wzRklSc2RtLWxnZkJHVElaNTl6dnkyOXR1alFCNmxGMWR4VG5FNkXSAZsBQVVfeXFMUER5eHh6ZHFUSDJWbUdTczRZa1JPNWozYTNNNE95YWV5Q3JhMXBkemxoTjhmX3NiazJ3cHUyQnl4ZUhvdHhlOWUyQS00YVFyY2tuT0VHMkJIMldkSGZ4NUN3V2FlbUJod2pHSExKcXZ5MUIydHNYamxBMXFONGJxbFdsRGR2b3JvYjlZcFBvelFOZDFPYW9sM3Z6c0E?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "반값 할인에 바닥이 안 보인다…호주 나이키 매장서 '블프 대란' - 아시아경제",
+      "summary": "반값 할인에 바닥이 안 보인다…호주 나이키 매장서 '블프 대란' 아시아경제",
+      "source": "아시아경제",
+      "date": "Sun, 29 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1dBVUJyYXprbmZDYnBHVVhURGFRa3p3WVFiaEFPWWVyV1M4SVB6ZG5TWUxrZFBoMnd6bEh3VEhvUG9tZUVjNDFYM3IyZ3RWeUdlb1RBLV9ySURHVEhBWVMxU21GV2M2cGhwSGVTdnJhZlNVTVBNbklVUlAyaHd6NVRB?oc=5",
       "image": ""
     },
     {
@@ -418,12 +400,12 @@
       "image": ""
     },
     {
-      "cat": "BRAND",
-      "title": "美 넥스트파워, HMM '탄소 감축분' 산다…이케아·나이키 이어 - 자본시장뉴스",
-      "summary": "美 넥스트파워, HMM '탄소 감축분' 산다…이케아·나이키 이어 자본시장뉴스",
-      "source": "자본시장뉴스",
+      "cat": "SPORTS",
+      "title": "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대 - About Nike",
+      "summary": "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대 About Nike",
+      "source": "About Nike",
       "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyR293cExLNkpLVG5SaU1GbHlzSTRaZVlyaGY2b1NicVc2ck0tRmphVXFmV3lZaWhsR2FMcXhfM0Jhb3Rxb2lFSURabjU5OURaLWRBZjdyTjF5c1JKYTJJbkQ1N21lQTg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WaWtzN0pXZlBSSE9hcWdXVUNHajkzbktfcmxxaTZsdWJMazFJYUhzSTdkUk5fX2gtV0h6NXEtdUNCMzdGZkszOFpseW5sMlJKLWF6NnU4R0xyZ05LUVE?oc=5",
       "image": ""
     },
     {
