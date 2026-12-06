@@ -1,69 +1,78 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-06",
   "stock": {
     "symbol": "NKE (NYSE)",
-    "price": "$37.32",
-    "change": "+$2.99 (+8.71%)",
-    "is_up": true,
+    "price": "$34.74",
+    "change": "$-2.58 (-6.91%)",
+    "is_up": false,
     "chart": [
       {
-        "date": "11/20",
-        "price": 32.92
+        "date": "11/30",
+        "price": 36.27
       },
       {
-        "date": "11/23",
-        "price": 33.76
+        "date": "12/01",
+        "price": 35.36
       },
       {
-        "date": "11/24",
-        "price": 35.75
+        "date": "12/02",
+        "price": 35.46
       },
       {
-        "date": "11/25",
-        "price": 36.66
+        "date": "12/03",
+        "price": 36.07
       },
       {
-        "date": "11/27",
-        "price": 37.32
+        "date": "12/04",
+        "price": 34.74
       }
     ]
   },
   "insight": "한 주간 Google News에서 수집된 나이키 및 주요 경쟁사 분야별 브리핑입니다.",
   "summaries": {
     "PRODUCT": [
-      "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다",
-      "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다",
-      "나이키 마인드 001, 초콜릿 브라운 노드를 장착한 '팔로미노' 출시"
+      "나이키, 새로운 어패럴 컬렉션으로 킹의 아이코닉한 '철권 3' 룩 재현",
+      "ABC마트, 나이키 협업 콘텐츠로 연말 공략…‘에어맥스 엑시’ 화보 공개",
+      "나이키와 마틴 로즈, 새로운 스니커즈 실루엣으로 돌아오다"
     ],
     "BRAND": [
-      "​나이키, 이대로 괜찮은가",
+      "[와글와글] \"나이키야, 쓰레기야\"‥반값 할인에 '아수라장'",
       "\"나이키인가, 쓰레기인가\"…전 품목 50% 할인에 난장판 된 매장",
-      "나이키와 미시간 스테이트, 오랜 파트너십 8년 연장 발표"
+      "나이키 반값 할인하자 벌어진 일…“나이키인가, 쓰레기인가”"
     ],
     "SPORTS": [
-      "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈",
-      "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대",
-      "글로벌 시장 동향 및 수주/생산 관련 모니터링을 지속 진행합니다."
+      "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사",
+      "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사",
+      "케이틀린 클락, 나이키 케이틀린 1 '크리스마스'로 나이키 농구 '착한(Nice)' 리스트에 합류"
     ],
     "MARKET": [
-      "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출'",
-      "미국증시 다우지수 '또 상승'..IBM·나이키 '활짝', 엔비디아·아마존 '뚝'",
-      "글로벌 시장 동향 및 수주/생산 관련 모니터링을 지속 진행합니다."
+      "나이키, 무디스 신용등급 ‘A3’로 하향…실적 회복 지연·현금흐름 악화 우려",
+      "美 블랙프라이데이 매출 5.8%↑…큰 폭 할인에도 나이키·룰루레몬은 고전｜Global Money Club",
+      "나이키 주가 45% 하락…17일 실적 발표 시험대"
     ],
     "COMPETITOR": [
-      "신한카드·마스터카드 뭉쳤다… '아디다스' 첫 제휴 상품 출시 - 머니투데이",
-      "[포토]아디다스코리아-KUSF가 함께한 'ONE TEAM 스페셜 챌린지'",
-      "[게시판] 신한카드, 아디다스 첫 글로벌 제휴카드 출시"
+      "아디다스 삼바의 인기를 위협할 아름다운 스니커즈, ‘이 나라’ 한정 판매",
+      "왜 아디다스는 로봇공장 문을 닫았을까...정확하고 빠른 로봇이 놓친 한 가지, 유연성",
+      "아디다스, 프리미엄 천연 가죽 축구화 ‘아디퓨어’ 출시"
     ]
   },
   "items": [
     {
       "cat": "BRAND",
-      "title": "​나이키, 이대로 괜찮은가 - 패션포스트",
-      "summary": "​나이키, 이대로 괜찮은가 패션포스트",
-      "source": "패션포스트",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1feEFiT1VHSm9URHdsTEVNZzVKelhHR2VBT3lGeTlmeXotcGE1STUwc1JaZmNYOE12YjhHcXI3eVE5THdCLUJqMy1uWlVKYkRBQ2ZFUUNORFUzbVM4TW9XSHpubU1vTW02eHVlbXVMVmkya2NCekE?oc=5",
+      "title": "[와글와글] \"나이키야, 쓰레기야\"‥반값 할인에 '아수라장' - MBC 뉴스",
+      "summary": "[와글와글] \"나이키야, 쓰레기야\"‥반값 할인에 '아수라장' MBC 뉴스",
+      "source": "MBC 뉴스",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LVWwwTl8ybGV0d3J5d2tnaC1LaFZCdFQwMHo1V3ZMeW9ITmFsanhjWHZmVDA4Z2tnVGZ1TXVVX0p5NzdGMVB0ZXZ3bWRmNDNWemY1Zmc1X3E1Ul94aHBpdEZ6WU02SGljVmxsOGVwYUFyMmxUNlpsejZR0gF6QVVfeXFMTmV4Qm9EZ3ZyX19EYm85ZG8zNzM2QVRVLWllUklIS2NpYmwwSnV0UHk1OHROUGRCWjJERjVNdDlPZmUxSHhxemRpSDB6SkFHdTJva1JNUWtIWDhncVZMX0Q5M21jMVQwS2M5cHNUUWtDaWpxUExabmtTR2c?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "나이키, 새로운 어패럴 컬렉션으로 킹의 아이코닉한 '철권 3' 룩 재현 - Hypebeast.KR",
+      "summary": "나이키, 새로운 어패럴 컬렉션으로 킹의 아이코닉한 '철권 3' 룩 재현 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZWVUaUNFWlZnWTJkQW9ZUDcwUTBWc08xOERWZVRnLUcwZ3N0eHNxOWpvWGdNTUtlclFoM1l1TFdzb0ViWXhOdURGUXh3b0FIbVRHdTIzdHdtbG1WeGlEWkoxT0NkTEgzSnFLYjM2VV9VaVFPWWwycXBXR3FRSm1KZ0h3LWRIbGtpZEVNTFBMYkg3dlhhNTEydGhlTGw?oc=5",
       "image": ""
     },
     {
@@ -76,390 +85,561 @@
       "image": ""
     },
     {
+      "cat": "BRAND",
+      "title": "나이키 반값 할인하자 벌어진 일…“나이키인가, 쓰레기인가” - 전자신문",
+      "summary": "나이키 반값 할인하자 벌어진 일…“나이키인가, 쓰레기인가” 전자신문",
+      "source": "전자신문",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9WM2FWakZWMl9IMmZkOS13bFZRN0hMU3dvek8xdDBWa2RsbU9aYVZKcFlEamctSEZkN0NSWWtCWXJyRlVBUk9DY3hWdGF1UQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "키움, 나이키와 14년 동행 마침표→감사 차원 '할인' 팝업스토어 연다 \"곧 새 스폰서 선정할 것\" - 머니투데이",
+      "summary": "키움, 나이키와 14년 동행 마침표→감사 차원 '할인' 팝업스토어 연다 \"곧 새 스폰서 선정할 것\" 머니투데이",
+      "source": "머니투데이",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01bWZwUHBSOURuTm12ME56em1PTE90X2lRa0E0c0w4Z1lzZ05WUF9KaTFScjQ1bTEyRENVbkdOdVdFNE9HZ016elJ6a3FFTy1JOTNpcEFfeDNDVGktQW5vNUwyeW9XWk5uTkHSAW9BVV95cUxNZ0M1YkVsbnlEMFpjc1FNX21uaGlBVkVJSHZJcmRVclJGOTdRcVRnZWtBYThrbzI1UllneXJWRlRLZkhta2ZoaGFvQXViRkdjN3JHZGRsaWR2cTNwMDJfYzZDMmxaYXdWalpOeVpTdlk?oc=5",
+      "image": ""
+    },
+    {
       "cat": "PRODUCT",
-      "title": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 - Hypebeast.KR",
-      "summary": "준 타카하시의 언더커버와 나이키, 미니멀한 갸쿠소우 캡슐 컬렉션으로 돌아오다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Sat, 28 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FWnRzdVNHNFV0UWFJSEstMktWMExjVzVTQjY1ZkR2TWdkVl9VVERkc2s0ZmNlemF0cjBhbmdUTFdRSFBnX3hBWS1nZktRRVlhdkp2OHJJTXNsenF5SzlJcmFyWVJFMExvRHJHZlNGZllEeVREV3RMSlZGbE1WQQ?oc=5",
+      "title": "ABC마트, 나이키 협업 콘텐츠로 연말 공략…‘에어맥스 엑시’ 화보 공개 - 매일일보",
+      "summary": "ABC마트, 나이키 협업 콘텐츠로 연말 공략…‘에어맥스 엑시’ 화보 공개 매일일보",
+      "source": "매일일보",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBOdlVZeTRVUVRKMW9aZFNOcjQ0bU8tOFcyc1o4MlpCSl8xYnk2OE1pLXJDdVp6YWliQ0NyN3NIcElObkk2cTMtLUtHc3RCVXdtd0RpenA0ck5oMUJJbGVDRW1IX1U?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사 - Chosunbiz",
+      "summary": "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사 Chosunbiz",
+      "source": "Chosunbiz",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQlhTN1RKbEdQWjZHeW9WMEowck9kZ0JtSUgxNzVoV2tHVkE1Njg5eTRtb2d0YXdZVjBCV1JkVUEyOWViYWtGUXJuVnZpa1JjSV9JWENKUUxodFVDSUVpLVFiQlpKa1FvdzB0Q1hHaG9aWGhHQVgwbDdFVm1YdlBlY2haTdIBlwFBVV95cUxOUXhLODFORDNuMjZJZVNzQVNrNXZfVnYzZnVqdGZ1WDA4TkJTN3N4UFIxWXZfaFk3Zk9BMVVmdFpRamktaG5wV0ZQdHpmOW83LUs3N21nWlFCcU42SUQyOC1PcVhtRUhIQXNjREprZ25qVTFMRmxheXc0ejVPWUdGdmdSb1pXX1ZJdHhZa0RuWFVnV0dBTmo0?oc=5",
       "image": ""
     },
     {
       "cat": "BRAND",
-      "title": "나이키와 미시간 스테이트, 오랜 파트너십 8년 연장 발표 - About Nike",
-      "summary": "나이키와 미시간 스테이트, 오랜 파트너십 8년 연장 발표 About Nike",
-      "source": "About Nike",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82d1N5V2hPT2k3YWFWSVBrN2czakc3LWhTTjZveGVwM3BodFpwWktKZEpXbVdqcnhld3NoYTBIcUJNbHI3NW1WaEx5VjRoLUdTazJBVUg0OTRGZWs?oc=5",
+      "title": "무디스, 나이키 신용등급 하향…등급전망 '부정적' 유지 - 이데일리",
+      "summary": "무디스, 나이키 신용등급 하향…등급전망 '부정적' 유지 이데일리",
+      "source": "이데일리",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkZmMUNQVmRLcExGYmxGNDBJQi1jSEhQVTdkdkd4YTFBMVV4UzRadWMyUGZqcHpjbW9CaEpUWGkxcm9ha21TZld0X3h6aUpqUVBTM09xTlIwNUNxR3hpZmdjVXRXN1dackhLUllxVmFCeE0tMksybVhXRTVHWENTYw?oc=5",
       "image": ""
     },
     {
-      "cat": "BRAND",
-      "title": "나이키, 20년 만에 F1 복귀…\"팀 말고 무대를 샀다\" - 매일신문",
-      "summary": "나이키, 20년 만에 F1 복귀…\"팀 말고 무대를 샀다\" 매일신문",
-      "source": "매일신문",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IQ05yaXhvOGl5WGNSWFRpWTl6bm0tMmNxN1BmdTdDaVdjZEFXSXIwQlNFdDYwVl85VTJhZHMxcmRpV2U0NjdIWE9iaHNrTWk2Q0ZvNTR2c1YtM19SQ19tQUdB?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "나이키 갸쿠소우, 2021년 이후 처음으로 돌아온다 - Hypebae",
-      "summary": "나이키 갸쿠소우, 2021년 이후 처음으로 돌아온다 Hypebae",
+      "cat": "PRODUCT",
+      "title": "나이키와 마틴 로즈, 새로운 스니커즈 실루엣으로 돌아오다 - Hypebae",
+      "summary": "나이키와 마틴 로즈, 새로운 스니커즈 실루엣으로 돌아오다 Hypebae",
       "source": "Hypebae",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdkFwclVfUElmLXNmNTdyal9RX0Z3aHlPSTNwMzZGOTNDV1JJeVpWd3dnNzRyRVN4TmV2amlwUGRoWjlfeFRMZzluN2gzeXVnYTk1RWtkT2NGTkowQTB6TUQwZ3d1aFNBZlhqeU1uaUMzTVBfNkxSYi1Pc01rSGhaTmxfSk40b296cWZVS3d4QktLeW1DRWRsaENJb1dINzVWaUxGWGxDVy1ScEdqMEZNZkFndw?oc=5",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODZSN2dhTjk1Tm1QXy1kaUhXaUpQT25LZkVaS2lkSjhZaThiYmxVRXFTWlprcmw1clhuSk01VVY2MTF5ZENSZUg0NjlQMmNGUFc1U1NjRExDOWVCNmhMQXF0MGdITGVjVllZXzFzZ3BudXo2UXY2V09KZkxIMF9PbnFFWm1FMWZQWkJZSGFCaTBPMGtQeXV1dGJLS3JpS1k?oc=5",
       "image": ""
     },
     {
       "cat": "BRAND",
-      "title": "나이키 패딩을 이 가격에? 무신사 블프 무조건 쟁여야 할 '브랜드 패딩' 7 - 에스콰이어 코리아",
-      "summary": "나이키 패딩을 이 가격에? 무신사 블프 무조건 쟁여야 할 '브랜드 패딩' 7 에스콰이어 코리아",
-      "source": "에스콰이어 코리아",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTN0pwYkVVNzlJWGR5Ni1Oazg1OG9pbUZUQTlob0E2eWt5RllVV3hJT3dpRzM0VWJteWQyOXBfNEluMGxfYjk5SVltekUyVUlQUHNjNUw3SjNEZw?oc=5",
+      "title": "[미국 특징주] 나이키·룰루레몬 블프 '패자' 공격 할인에도 방문 줄어 - 뉴스핌",
+      "summary": "[미국 특징주] 나이키·룰루레몬 블프 '패자' 공격 할인에도 방문 줄어 뉴스핌",
+      "source": "뉴스핌",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnUzEwT2JUWDByWDd3Rk80ZW5VYndxQXVVdWllcHo4QkZpLVNiN1RSbV9vOXZlUnpka3pDZ19OVjNDQnpPeU80SDlWTHNoMVdnNmZJRHNGMlUyV1RJ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "“나이키야, 쓰레기장이야?”…운동화 반값에 매장 초토화, 나흘간 6조4000억원 쓴다는 ‘이 나라’ - 헤럴드경제",
+      "summary": "“나이키야, 쓰레기장이야?”…운동화 반값에 매장 초토화, 나흘간 6조4000억원 쓴다는 ‘이 나라’ 헤럴드경제",
+      "source": "헤럴드경제",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VOTJVMHJKSHROU1pqN2VERDhqUURkUHRJRUl3WVlRMFhCcVFIYkNBYUtBRXZRNnl2STg1QzRFX0lDMFRlWldOMWllbUE1dXpubU41S2Zn?oc=5",
       "image": ""
     },
     {
       "cat": "BRAND",
-      "title": "“나이키 매장인가 쓰레기장인가”…‘블프 50% 할인’에 아수라장된 매장 - 동아일보",
-      "summary": "“나이키 매장인가 쓰레기장인가”…‘블프 50% 할인’에 아수라장된 매장 동아일보",
-      "source": "동아일보",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJU2JHLW9ZVjg2dVdqcjhELS1iX3V2dE5MVmhkYmpqR2pHZno3azhsaWFCaXRGVEZvamVUX3RXczJOcVVkcTZjUjBjMGhrdnBKVG9vY0tkblFxWC1hbU91ZmVoTWp5RmRlTHA2R9IBYkFVX3lxTE81TlF4WW5GcDVmWTZGRW1POVZGcGhwU2lySWRXMG9sdUhCdXF1UThZeEdjVW00eWpzSU0xd1Bob2RIX2QyZk1kRjltblFxbTlUNXF2NUctSnNnc1hEOVFFY1V3?oc=5",
+      "title": "나이키 에어 포스 1 로우 '크림 헤어리 스웨이드', 토부터 미드솔까지 퍼지한 매력으로 무장 - Hypebeast.KR",
+      "summary": "나이키 에어 포스 1 로우 '크림 헤어리 스웨이드', 토부터 미드솔까지 퍼지한 매력으로 무장 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEpQdTY0UTBfTkl5VDhVNFNJbU42T1JGUTF4dmljdDVZRFpwZWFLelFVRXFDSDNhQW8zdGdnRmp4QThwRW15R001X1hUa3Z4VXJtb1dCWVhOWUtoa0gySjB2dEREN21ZMnFGVXpoa0N5WTViTjNRWC1VeGdQVzlIaUJuSGd5azhpcGNWcVBNZi1rblgwN05PbW5n?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "ABC마트, 나이키 에어맥스 엑시 커플 화보 공개 - 전자신문",
+      "summary": "ABC마트, 나이키 에어맥스 엑시 커플 화보 공개 전자신문",
+      "source": "전자신문",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLd2U4S3BfclppVVVQQ2dTTVZVNlhFcXRfN1poblJOa3QwUjItN2dXLVZRdVhoUjhRVnQ4VEJ5Wnp1cFlhTVdmUG5qd2l1Zw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사 - 머니투데이",
+      "summary": "키움, 14년 입었던 나이키 유니폼 바꾼다…6일 특별 팝업스토어로 작별 인사 머니투데이",
+      "source": "머니투데이",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tcGxrbUxwbDBLZmQwa2VveFdaTVlORXg5cjM4X09zczFXUURLZlJtbTdTS0hlZ1Z6SFlMS3pfd0JOLXpRMW9OTGtUc2hZZ2lhSGV2OUJMQTVlQzFqNzAtYTB5ZXNLRmEwWUHSAW9BVV95cUxOUFFhRzJ4SUhVclE2MktxZkF2cXdRcDQtWXdmTUxuMFl2S2tfM2ZlejdhSHNkSHdWY0VpNjFLbDNsY2pzbU03cjlRX3BiNTBnQUFhWXlYMlU1d0Z6TVVVOU9rZ2xfT0hULXdVRXVsbkE?oc=5",
       "image": ""
     },
     {
       "cat": "BRAND",
-      "title": "“이게 나이키야, 쓰레장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 - 서울경제",
-      "summary": "“이게 나이키야, 쓰레장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 서울경제",
+      "title": "블프 최대 패자는?…\"나이키·룰루레몬, 할인해도 안사\" - 이데일리",
+      "summary": "블프 최대 패자는?…\"나이키·룰루레몬, 할인해도 안사\" 이데일리",
+      "source": "이데일리",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWwzM2ZZVWdSTTI3Y2xHRjNUTXJwSHkxdHRfOTZObXBtTmVTVFJrcF9WLVpsY3R1bm9raW1OVTdvTE9CbTlrUFVIS3BDNFhfYVdod0xNOXpLYUR4TGI2OVoyd3liQTE3T1dwZnZ2QTI2ZlJTVFZsLUR5Wk9MUDk4Uw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "케이틀린 클락, 나이키 케이틀린 1 '크리스마스'로 나이키 농구 '착한(Nice)' 리스트에 합류 - Hypebeast.KR",
+      "summary": "케이틀린 클락, 나이키 케이틀린 1 '크리스마스'로 나이키 농구 '착한(Nice)' 리스트에 합류 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzRsQUF5aDd3YkRlN01TUW5ybGZBd29EZXpNNm0wY2xmV2RmcUhrcXN0RkdEaVZDd0d1YzR5WGZWUUtOMVM0RkdkcFRabWtyWjRvR3MzWVY3eWF5a2pWMFA0M2hLbUxwQkVzYlBzNHU4REJFWTZ1aVMyaE1ZV0FuZk5oOFVMQlVQczBlRXR0d25mMVBaUkE?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "나이키, 하이퍼베놈 팬텀 RGN '볼트 글로우(Volt Glow)' 출시 - Hypebeast.KR",
+      "summary": "나이키, 하이퍼베놈 팬텀 RGN '볼트 글로우(Volt Glow)' 출시 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXVZc3NxRnRLejZQdVY5WEp0UFVsRzk4dk5UOEVyVnVtUkdZc1JZSjFpQlpnV09uRHNsR3Z1ZnE4eUp0TVhCVnNCanNUV2VEUmpFUUVWSGswQzRLOS1SUmlDYVpKVE04WlFvdnU1emFQUG5IVXc0RnFLb1J3OUZJeTJjTzBEaEZkNUdaODU1eFBRMjBvYmVVSg?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "나이키, 데빈 부커의 북 3 'WNBA ASW' 측면 패널 스우시를 덜어내다 - Hypebeast.KR",
+      "summary": "나이키, 데빈 부커의 북 3 'WNBA ASW' 측면 패널 스우시를 덜어내다 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcG9rLVQyUnBhWGpKOUllNmR1YVZhRTBaLV9JcGZ1X1l3NEFnSzYyVHdZSDdFUUhrdlZnXzA4bUZDaF9WR3NldmZPeVg5cHZjVzB6VmFZTnNaQjVzTkFZdmRKZjB2eXE4cExqcmRzRDY3eUtJczBlVVNwNWtkTWppV1VEVWpWXzF0dS0tekFmV2loc0dOTmNEYnJtbw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키, 대학팀을 위한 익스클루시브 케이틀린 1 '애리조나 와일드캣츠' PE 공개 - Hypebeast.KR",
+      "summary": "나이키, 대학팀을 위한 익스클루시브 케이틀린 1 '애리조나 와일드캣츠' PE 공개 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYm9jWkhXamlMVEpKdUxUWUc5QW00N3NWd2hvRkk2VVctQTgyTkdtWWp2YWYzVE0zQmpHSXVWRGZ2akFGSzZlQ0FyVGlxVkJEUnZLZ1RYY1dJYlQxWnQ3Z1NQOVFqb2JlWmRlYi1OY3Q4LTBUS3BzdXZiSmtOd090aGhSdDNJbzg4Y3BPZVJiQjVGY2gtU29RQU9uZjhGNVl5b0Z4WEc1cDdaX3M?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키, 홀리데이 시즌 석탄 전통을 담은 코비 6 프로트로 '콜스(Coals)' 공개 - Hypebeast.KR",
+      "summary": "나이키, 홀리데이 시즌 석탄 전통을 담은 코비 6 프로트로 '콜스(Coals)' 공개 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUppdTZtR1VzTzYySWFyb1dnWTZRZFBHMmVtcDFWYTNmY3BDYnJRTDB2Q0ZrVHlURVFGMTdyM0dQYTZCbU15T0ZobjVqYk9ubTZmajg0bnNZN0ZYNVBoQWZlWGtvMjREOTBpMkxNU3NfU2g5S3FJN1NzYW5MYUNPQ09kOA?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "무디스, 나이키 신용등급 'A3'로 강등…\"턴어라운드 지연·현금흐름 악화\" - 연합인포맥스",
+      "summary": "무디스, 나이키 신용등급 'A3'로 강등…\"턴어라운드 지연·현금흐름 악화\" 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42bzlob1UzTjJDNVJTd0Fnd0hvc0lhSThVdE1INjJJQWhxZUItVnA0UUVJVWZRMGFnb185aVlrbUwzR1JibVNFbVdTbHZJQ2JhUUtUdnhGcVNvbF9FSGdvTmQ1MFgxUHBLeDhVbnI0elg?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "[단독] 무신사, 키움 공식 유니폼 유력…나이키에서 교체 - 헤럴드경제",
+      "summary": "[단독] 무신사, 키움 공식 유니폼 유력…나이키에서 교체 헤럴드경제",
+      "source": "헤럴드경제",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxdUVzVzBaM1J3NFl1QVBTMUVUME5vbG1CbkYxdDVvMTI0ZDRfSWlLd1h5Wm5mMWt2emZuZGpyeGNqbzJmcV84eXhfbGlrYTFtWjJnNllB?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "헬리녹스 X 나이키 ACG, 한정판 ‘체어원 (re) 차모 카모’ 국내 단독 출시 - 스포츠경향",
+      "summary": "헬리녹스 X 나이키 ACG, 한정판 ‘체어원 (re) 차모 카모’ 국내 단독 출시 스포츠경향",
+      "source": "스포츠경향",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10R0xNSERzVnNMOUJuU2FXVmU3R0xyMWd3emh4SWk5STh1WHFCM05ablN2d3NXcV8tMF9jR3U4YzMzeHdOQWtyYTdWZmhWOTBzank4c1FrSFhVeG5DTlHSAWNBVV95cUxPVjVGbDB5MDItdkZkMzJyeWxIRG1CVURFT0pQNkt1SnZiRndiTVZlSjA3LUV6MnI0d1hKZ1ZwbF9GZ0x5S1NlV3I2Zkw5RnBCV0NHWHdvTlhrcWVOcHNuZFl4Rlk?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "ABC마트, '나이키 에어맥스 엑시' 활용 커플 스타일링 화보 공개 - 메트로신문",
+      "summary": "ABC마트, '나이키 에어맥스 엑시' 활용 커플 스타일링 화보 공개 메트로신문",
+      "source": "메트로신문",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rLTA2a1o4bHJXMEpEVzR1bHltVEpJV21EM0FCUGxZQlJGVWFoeEtyVERTRzJobXNjYTVfbGYyVXBBQ3BVZXJBT3JGblBPTEoyY1FSN3pZS0tEZ1ZaUnYxZw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "사상 최대 블프에도 '양극화' 뚜렷…파이브빌로우·TJX 웃고 나이키·룰루레몬 울상 - 연합인포맥스",
+      "summary": "사상 최대 블프에도 '양극화' 뚜렷…파이브빌로우·TJX 웃고 나이키·룰루레몬 울상 연합인포맥스",
+      "source": "연합인포맥스",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tMS1nLUJ1WUFFc1lqMXo3LXhMMWdfZ3NCRllrWlN1Sjd1dThTM1hGUTM0b0NBaDFqZ09GUm1aU2toRnZBV2dNWS1yTks1MElySVhqWWl4R0xrZjhKWGdNVWgtcDBKM0VpcVdrWUxQRV8?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "아디다스 CEO가 나이키의 비판에 응답했다. - Vietnam.vn",
+      "summary": "아디다스 CEO가 나이키의 비판에 응답했다. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1VFRmV1dGNlJCMy1YaXM0MGlCclFJUXlVZ3M5Sm1Zak84ZGhBMVhJb2VOc3ItbGpmZmNDUmxWZTJzcjh3cFVHeExJY0xPYmQyMnVhMEotZVRIb3RQRnc?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "“이게 나이키야, 쓰레기장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 - 서울경제",
+      "summary": "“이게 나이키야, 쓰레기장이야?” 50% 할인에 난장판…“직원들이 안쓰럽다” 쇼핑 열풍의 민낯 서울경제",
       "source": "서울경제",
       "date": "Sun, 29 Nov 2026",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xZWxObnBlRjhMb0JSN2Q5UG1ZZVNJM0RTckRpbWdhaHp0WUp2b2Q4ajVNWWY4anFXckpINEhIcUJncWVWcmNEdUUtQjJqTHhqWWfSAVNBVV95cUxPOVVnaFFsTllRdndXc2JuTVJfOWxydmg1RFZjWmNuR1dvbWtvQ29vdFY1Z1BHMC10QXZoRmQ2a19hMzJyNFVPR0M5TER4MTJGT1JLaw?oc=5",
       "image": ""
     },
     {
-      "cat": "BRAND",
-      "title": "[기자수첩] 구찌·에스티로더·나이키, 불황에 왜 더 흔들렸나 - 프라임경제",
-      "summary": "[기자수첩] 구찌·에스티로더·나이키, 불황에 왜 더 흔들렸나 프라임경제",
-      "source": "프라임경제",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sbU5iUnQ0bk5rXzZFa2RSclJoQUZkSllobzRDeng4R2FkdHVMVTk5emZ2TXFyakUwd0JjZl9Ibk5RcGN1ZTBGMTkwT3cwUmZyYThTaWJHbU9sUmdlb19ET2lhZllyQQ?oc=5",
+      "cat": "PRODUCT",
+      "title": "ABC마트, 나이키와 연말 커플룩 제안…'에어맥스 엑시' 화보 공개 - 뉴스1",
+      "summary": "ABC마트, 나이키와 연말 커플룩 제안…'에어맥스 엑시' 화보 공개 뉴스1",
+      "source": "뉴스1",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iS182N01VSW5mWGc4LVRLVFZ5SVBvLVE4eEp3RWprTGtJN1VaOHFqQlR0QTB2VExkUVhydm1HQm9BZmN4VklBX09kRG90ZU5vNUdnYW5jYlJvMGtIelA0?oc=5",
       "image": ""
     },
     {
       "cat": "MARKET",
-      "title": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' - 어패럴뉴스",
-      "summary": "나이키의 새 회생 전략 '2031년까지 50억 달러 추가 매출 창출' 어패럴뉴스",
-      "source": "어패럴뉴스",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QVmxpakh5TXg0WmVnN2VnSVphSFR6dXV6Q1ZGQ0xURkRRRldqMVF1bF8tMHVlYkR0WHlIQzUweXFFNGN1OVREb2cwLXVsTVBJSFFFQ2QxQ3NBeUkwSTBPb19TUmJQWEk?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 - Hypebeast.KR",
-      "summary": "마틴 로즈의 최신 나이키 스니커즈: 비즈니스에 트랙 앤 필드를 더하다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VeTZJS0ktanUycVdmR1llVnl5YzdmV1gtcTByM2ZPUHhqNFA3V05KM05yeHJzT29qR0FGZnZjTEt1c2hVeGRkYUtWY29TdlpYN3h3Nmp4eTBpcThwTHltY0g3czBCQ1NBckZLeWFUU3pBc0tNd294eEZn?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "돌아온 나이키 Gyakusou, 퍼포먼스 러닝의 미래를 향한 도전장 - About Nike",
-      "summary": "돌아온 나이키 Gyakusou, 퍼포먼스 러닝의 미래를 향한 도전장 About Nike",
-      "source": "About Nike",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jM0FFT1h6Y2R2UmkxU0h2YWU0T3pUaGZpSVhIb2ZZNnFwZC1tQTVORmxkc3JTeEtwT3hGVEdTWmJYeVZ0dVhRMl9Jb2Z2a2t3dFQyMmVCbzZYaUNKQ2NEQUl3?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "리사(LISA), F1 라스베이거스 그랑프리에서 미공개 나이키 줌 스트릭 3 첫 선 - Hypebae",
-      "summary": "리사(LISA), F1 라스베이거스 그랑프리에서 미공개 나이키 줌 스트릭 3 첫 선 Hypebae",
-      "source": "Hypebae",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV0piVlgxMV83UjJLODA2UDE0MWZGRkFDcGlFbUc5Zjl1TzU3RVhmdWNZTnVJeElGaVRrNTZPbG1tUWRtTjZvOVFuSUR0WkJIN0N1dzFOWjZkWFREX1VVT1JYak9raHRDT3luSlFueXY3MFVXbWNvTDY2VkdXai0wQXl1S1l6dTBfcjN6YmdZenRkX1BiM0daelA0bmgtRWxxUUE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "나이키 마인드 001, 초콜릿 브라운 노드를 장착한 '팔로미노' 출시 - Hypebeast.KR",
-      "summary": "나이키 마인드 001, 초콜릿 브라운 노드를 장착한 '팔로미노' 출시 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Thu, 26 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0VHZUtubzl0WHVuQ2RPdXMwTkMwRFRvSWg2TS1UWUstVXl6N0dwb2hYSVJWcGFaY3FwVDVlbHJJMkFlczVNcnRLNjJ6ZWpWb2RjclluLV9ZY3g5ZHlzcmZRSVQyT3lEQzV5akVMdHJsZktoQklNWjlJM3o2YmpRMHBhYW8?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "나이키 덩크 로우 \"크리스마스\", 광택 있는 파인 그린 페이턴트 소재로 감싸다 - Hypebeast.KR",
-      "summary": "나이키 덩크 로우 \"크리스마스\", 광택 있는 파인 그린 페이턴트 소재로 감싸다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNTJOZXBfd0RmWmVuVFdaQ1hOSnUzNWZBSkFwdFYweEhXektiNGptaWlvQlNPLVRRNHF5SGtJX1FWcGVGdmg0ZnVPQlA4ZC1hSVZOQmFkaktkdUI5VnJsQ1BDUTA1eTJMbk4yMkl0TDkwekNsd0IwRElTU2lLcUpjNktfMWdwZVdE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "나이키 마인드 001 '일렉트릭 그린', 밑창에 숨겨진 가장 강렬한 컬러 - Hypebeast.KR",
-      "summary": "나이키 마인드 001 '일렉트릭 그린', 밑창에 숨겨진 가장 강렬한 컬러 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcWNrRUtELWp4alR1U3ZCR0NvRlVzUWRUdFdrOTVqS1IyVlJDUzBjRVAtN3QwVkxFd1RmYkxqM1VzZHQtNTloVjF4aDNFYkp4TGVtTUgtcjV4SkNfMER4cWhqZkkzWXZIZTNYVnBnMDZ1QUxGajJvZDNMTmp2dHZOQjZHRzd4Z0RNTjdmMw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Cactus Plant Flea Market x Nike Flea 1 \"Barley\" 공식 이미지 - Hypebeast.KR",
-      "summary": "Cactus Plant Flea Market x Nike Flea 1 \"Barley\" 공식 이미지 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd0xHRFpIUV82ZG5pNGtpR0JoaXFCQVFWam9kbmhMMWtVRE5KXzJXeEV5R21QbmszSjVsaDFPR1ZkbHdPdVU1aWNTN01VQTFNNDN1cWsxWmd1enFBcElib3ROdlVadWlCaEZuOWVDdWhyT1hmRXdVZHk4dVV2czB6UVNPc3JqaWRpdmRVbl9aRGpUeFY2ZUt1T1hVNHRMS0VIZER4RXpwRQ?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "프레드 어게인.., 나이키, 몽키 숄더가 인도의 2007년 및 2011년 우승 키트를 하나의 크리켓 셔츠로 엮어내다 - Hypebeast.KR",
-      "summary": "프레드 어게인.., 나이키, 몽키 숄더가 인도의 2007년 및 2011년 우승 키트를 하나의 크리켓 셔츠로 엮어내다 Hypebeast.KR",
-      "source": "Hypebeast.KR",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlhnQnlVT24xX0lRUGM2VThGSVRaUzlIRXlZQ1k2WHNhZ0lOdVFEa25JX1FBRWY4bUllbko2NXpwX0lzcEVpYnBwS3lGTkF2eUJLcXhCaEdtZ2g0ZHdGa3NhejRWT2otZlU1cW5jdmpBRmt2a1FFdy1VVHdHSUpPdzFNZjlmb3JTWTRkYkY4dEdNQQ?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "SPORTS",
-      "title": "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈 - SeattleN",
-      "summary": "독일 축구대표팀, 2027년부터 나이키 유니폼…아디다스와 오랜 동행 종료 > 시애틀 뉴스/핫이슈 SeattleN",
-      "source": "SeattleN",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBxSUk4RDdFRzd6UFVIZ3dSY2wya0RrakFxQklTZHJNWUVYMi1UZEtSMjVGMnlvNGZmckQwV01PZGNZUkhicXZBUGJR?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "에르메스 가방과 나이키 신발은 GTA VI 열풍을 활용하고 있다. - Vietnam.vn",
-      "summary": "에르메스 가방과 나이키 신발은 GTA VI 열풍을 활용하고 있다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40dllzNU5XeDdaWFUxZzBZRG02SlFSNFhCeFhiaDhDTlVqekxHVHV1ZW9SYVF4TGFFOFZsc2pZdnRSdlB1aDFDc3RIQzBQdzdOM0Y2QW5yMC1pQTFOWldrVzZObHhKcWt0c1dJX3VBdGFER1U3dUc4eA?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "MARKET",
-      "title": "미국증시 다우지수 '또 상승'..IBM·나이키 '활짝', 엔비디아·아마존 '뚝' - 초이스경제",
-      "summary": "미국증시 다우지수 '또 상승'..IBM·나이키 '활짝', 엔비디아·아마존 '뚝' 초이스경제",
-      "source": "초이스경제",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JVk8zN0FrMGdiM2Npb1RzQzhjdGtRVEFiUE55WkVjRWYyTUhyZTZtdlNoN2FoYVRWLWZMQ0l4R29scG9kaHNBU2VIc0NaeUpsRG1oR3dzMjlsRkhSOC1ESEdTOUlqT0VIbFA3S28wWEhORGfSAXNBVV95cUxNSVZPMzdBazBnYjNjaW9Uc0M4Y3RrUVRBYlBOeVpFY0VmMk1IcmU2bXZTaDdhaGFUVi1mTENJeEdvbHBvZGhzQVNlSHNDWnlKbERtaEd3czI5bEZIUjgtREhHUzlJak9FSGxQN0tvMFhITkRn?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "[단독] MBK, ‘나이키 원단’ 동진섬유 매각 추진… 앞서 글로벌 기업과 협상 불발 - Chosunbiz",
-      "summary": "[단독] MBK, ‘나이키 원단’ 동진섬유 매각 추진… 앞서 글로벌 기업과 협상 불발 Chosunbiz",
-      "source": "Chosunbiz",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMWdndG1oQXc4cjJaXy1JWFlrV3NjYy1OM0FfRElfV196bm1XS0JMUzY4cURUOWNDZHJxUjdSQXJ4UzFqM0ZQS0ZHSVlBR2R3d0tjWnNXSHBYRzlSSjdNN0wzRklSc2RtLWxnZkJHVElaNTl6dnkyOXR1alFCNmxGMWR4VG5FNkXSAZsBQVVfeXFMUER5eHh6ZHFUSDJWbUdTczRZa1JPNWozYTNNNE95YWV5Q3JhMXBkemxoTjhmX3NiazJ3cHUyQnl4ZUhvdHhlOWUyQS00YVFyY2tuT0VHMkJIMldkSGZ4NUN3V2FlbUJod2pHSExKcXZ5MUIydHNYamxBMXFONGJxbFdsRGR2b3JvYjlZcFBvelFOZDFPYW9sM3Z6c0E?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "반값 할인에 바닥이 안 보인다…호주 나이키 매장서 '블프 대란' - 아시아경제",
-      "summary": "반값 할인에 바닥이 안 보인다…호주 나이키 매장서 '블프 대란' 아시아경제",
-      "source": "아시아경제",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOY1dBVUJyYXprbmZDYnBHVVhURGFRa3p3WVFiaEFPWWVyV1M4SVB6ZG5TWUxrZFBoMnd6bEh3VEhvUG9tZUVjNDFYM3IyZ3RWeUdlb1RBLV9ySURHVEhBWVMxU21GV2M2cGhwSGVTdnJhZlNVTVBNbklVUlAyaHd6NVRB?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "액섬 테라퓨틱스, GRI 바이오, 나이키 - TradingView",
-      "summary": "액섬 테라퓨틱스, GRI 바이오, 나이키 TradingView",
-      "source": "TradingView",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5YelNYaVBCRmJyODh2Z0hyTTI3R2xDMURXSHVqWk5uNVpIUHBXal9WQk9JUzJ4dXBzT1V0Q3pMMmRsQ3VIZWgxZ09jSnZnRGc5V2NSV0kwNkl2Unhwc2xJWkV6Z1hDVzRmZWNRaHExaFhTN3FneHhPNA?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "HMM, 이케아·나이키에 이어 美 넥스트파워와 ‘그린세일링 서비스’ 계약 - 매일경제",
-      "summary": "HMM, 이케아·나이키에 이어 美 넥스트파워와 ‘그린세일링 서비스’ 계약 매일경제",
-      "source": "매일경제",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFa3ZwZnJZMFBCYnNmY09taU54cDI4ZU9RdlpKM1BaSk9WZ2poSElXNWluY3BoSnh1UDk5XzlTVWRkMG8xajhUc2JCWTFPTlFYazRNSE5R?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "나이키는 챔피언스 리그 공에 대한 25년의 유산을 물려받게 될 예정이다. - Vietnam.vn",
-      "summary": "나이키는 챔피언스 리그 공에 대한 25년의 유산을 물려받게 될 예정이다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "Thu, 26 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1LcWRWY3o3dFUtdW9sUWJOTk1JeURkREZfNkdyamtFd3lzeFdxdDdMWW5PM0NGVG9vSV9QR19vdUIwQUwwc1JnRFdQQ3A5TFRzRURuQUI2OWozZ0NVYmdnTVVxTzFVZ2p0U0VXd1lTZzNWSFVza3ptSmlzenpUUDFWRFJpd0JDZzdpVWF1Y0k?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "한 여성이 수백 켤레의 가짜 나이키 신발을 사고파는 데 연루되었습니다. - Vietnam.vn",
-      "summary": "한 여성이 수백 켤레의 가짜 나이키 신발을 사고파는 데 연루되었습니다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "Thu, 26 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGRlY3VGVE1LSzhGMXhzNnZJRDNacndVMVVsOHoydWUwa2xKbVhmTS10OE5LM0k5cnZsYjZJemNsMEJ0ZEI1bFJhX3AtNWU4WTZrQndqSnppYUs4SzJ1eE1LNGdsUzA3Z3UzcDk0OVRpdXZGc3JwOU04RUtMM01pc2xFelBCOWpTQW9RRg?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "에어 조던 1 하이는 2026년 이후 대량 생산이 중단될 예정입니다. - Vietnam.vn",
-      "summary": "에어 조던 1 하이는 2026년 이후 대량 생산이 중단될 예정입니다. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLUgxLVVkRncycWg1dkZjWWhaQnl1V0k3M1NZcGJEczE5R0hNeDkwQjNZSk9Cd3Z3UlRrREJQSDItMHN6RFpGNnF1RXdXcmlSNXhLakdHRXY0T2tFemQtUUlPVW9tTWNfWkJ0bEQ3WXJ0YS1IdHplVUdseTI5bnVoLUhLQQ?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "PRODUCT",
-      "title": "나이키 갸쿠소우 2026 컬렉션, 5년 만에 돌아온 언더커버 협업 라인 - PAP Magazine",
-      "summary": "나이키 갸쿠소우 2026 컬렉션, 5년 만에 돌아온 언더커버 협업 라인 PAP Magazine",
-      "source": "PAP Magazine",
-      "date": "Thu, 26 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFhSUmNWaE53dmhnalphYkxZTk9VSDYxVlNsdVR0Mm14U2lnNVhrV2VTNWgtbkpkYTNRUkJsM1Q1cGMxU2JiWFhfOEU4M3hkOERFRVRCTlV4ek9UYWFPb0kxd1BoNUVFZTlQQUJZa25UTXA5d2pTNTNHcVI2V0x6U0dRcmdwa0JNTGo2SjhZcXBxdmtUaEE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Could Nike Actually Climb 64%? Or Is Jefferies Totally Wrong? - TIKR.com",
-      "summary": "Could Nike Actually Climb 64%? Or Is Jefferies Totally Wrong? TIKR.com",
-      "source": "TIKR.com",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU2ZvX2RCTlVpV3Z2MlhfLS1FRkZyY2xJc1hLQ0NMQk1IUklKZW01SUJyc2tFbzdpU0ZQZUpocFRCblpsSXBsb3BsYW4xYnlUSEJzZ05rSlA5Y2kyV3NOdGxHaXFCYnE5aEJaRVpVUlNySnFoWThwdTlNbnlNY05faFduTDQ2Q0x4Q3dOWWtZNW1Pdw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Nike Soars 6% as Competitor Calls US Foot Locker “A Particular Bright Spot” - TIKR.com",
-      "summary": "Nike Soars 6% as Competitor Calls US Foot Locker “A Particular Bright Spot” TIKR.com",
-      "source": "TIKR.com",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWkRxb0xNYUtBdTN6azRBQ1Z0QVZubTZvbXN6NXY3cjNfMkVLWW9oYlNMRHpEUk1VMzhBS1dTM09IWVg4VXZ1dmdiSE5NcU5BQ2ZCOXBCTHg5ZFFrTnZQdTgxWjZZd25VUUxaMUlfWHpuVW1vMXpQSHhpRTB4VVZvMzdyMFJMNWNxaUVLNWR2akx1eVYzQ2FYRm8yTGh5Y3VuWnJF?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Ken Fisher and 9 Other Big Funds Sold NIKE Last Quarter, While 6 Bought. Who’s Right? - TIKR.com",
-      "summary": "Ken Fisher and 9 Other Big Funds Sold NIKE Last Quarter, While 6 Bought. Who’s Right? TIKR.com",
-      "source": "TIKR.com",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYjFHbVlTTk9CcFA3bXBzUDA4ei1fbzc3aDNhUEZsNXg0LUM1RFpqdlVqeEludlVZUHFJTkpmZmlrRldxb3Bwc3NSWGVfODN0SGlCcjA5VWU3c0ZlMGJNUmlTMktpU3RrX096UHZCa25uU1Z5djBwMXBCa2ZLTDZkRlRwYlQtYzFTclM5ejN4NExkVE1iMENObnhfWG1tZzJ0ZVE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Nike Soars 13% in a Week as Dick’s Sporting Goods’ Chairman Calls Its Jordan Reset “Really the Right Decision” - TIKR.com",
-      "summary": "Nike Soars 13% in a Week as Dick’s Sporting Goods’ Chairman Calls Its Jordan Reset “Really the Right Decision” TIKR.com",
-      "source": "TIKR.com",
-      "date": "Sat, 28 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaHBzSF93VXZOeE5CQ2VYUkQzaHllaTZkYkVPRG9XNVlPbklZLXpVcFBGbng3LVhpN0lPX3g0anF0WDc3UmlGS2pOWG1DTkV4dlZiN0NFdGtXRXk3UnZieW9IcEtpckMxWDNJVjAycXFob2J1aTU5SXpaYU5vWEJreG9DQ2xrWE9hYW5DTDBtbXdDUDlNdXptVl8teEN3Q0pKdE9iYnhyNmpzeXkyZ1ItVmlQeHpKS2pra3hzUVFwN05peDROOU5zX1hMTFI5LXU0?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Nike Stock Is Down 48% in a Year, Pushing Its Dividend Yield to 5% - TIKR.com",
-      "summary": "Nike Stock Is Down 48% in a Year, Pushing Its Dividend Yield to 5% TIKR.com",
-      "source": "TIKR.com",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjE1eEt0ZFRZUkx4WktXQlo5bHRWRkNVOHJseTlMUzlqdlZUUTVHOEZBZXViN2xnZUtnNmF4YWdESUNTNVFnaFBDaXJQUjJUQU5pd2dLbFY1N2NtcmN3dE02WUR5bWNENnlYYkJ2S2p1THV4ZnJwd2d2dzQzSTE3Zi05b3dFVXJCdFdoMnhEYlUtZTlmY3dz?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Forget Walmart: Nike Has More to Lose From Vietnam’s Proposed Tariff of Up to 35% - TIKR.com",
-      "summary": "Forget Walmart: Nike Has More to Lose From Vietnam’s Proposed Tariff of Up to 35% TIKR.com",
-      "source": "TIKR.com",
-      "date": "Fri, 27 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMThEdjhzem9FcUdjM3pkVmtyX3pxU0JGQjZxMkZxX2R6ZDNhclFJcURRVE9sS1RIWEtMcG4yNEZocU1EQ2ZCeTduVFJlVWdCMF9RNDhPV21GdXZtNV9OQ1gtSWRGVmZzQzV5bExYMldJeWp3ejJ0RmZIdGFJd2c3WXc0TUp2Y1hiSjdYOFREUWJGRnZVWHR4UkpkMVd2QzJVNmVULUpXRG12YUU?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "Scott Galloway Is Buying Nike’s Dip. He Says Its Injury Isn’t “Career Ending” - TIKR.com",
-      "summary": "Scott Galloway Is Buying Nike’s Dip. He Says Its Injury Isn’t “Career Ending” TIKR.com",
-      "source": "TIKR.com",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmtfdWNZTWRHdGh2cXY4WGZ3U3dQVjhNTDRLa1g3YkMtdjFqTDFuSHFoUFhkSFp0elFEN2VudTgzSk9ZeDhsa2tUMnBqTkdUeU5ENGxqQ3IwSjVCRUJHTUZTd1U5ZDFHMEhwb1MwMXFiSlBGR2w1R2ZLeGdfRmxiVGVaZUlFSUpuNUhQRm85eFZpT1d2WlBnUTFVVkxDXzhJNXhZ?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "BRAND",
-      "title": "나이키(NKE), 2,200억 달러 증발 후 S&P 100 자리 상실 - FinanceFeeds",
-      "summary": "나이키(NKE), 2,200억 달러 증발 후 S&P 100 자리 상실 FinanceFeeds",
-      "source": "FinanceFeeds",
-      "date": "Wed, 25 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hWFBpTXY5YVUtdHZ6WXZaa3pQNGo5MC1NS0JNRmRIbEFqVnZybGtLemUyZlR3ZEZ4WlYzTDdTbkstWWJTX25nTWJrd2k0bU50Z0pPQmY4MHhFSWlIN05yMW9ibHJLTVZMS09HaWlRMjBxdw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "SPORTS",
-      "title": "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대 - About Nike",
-      "summary": "나이키, 월드게임 2회 우승자 다이애나 플로레스와 계약하며 플래그 풋볼 선수 라인업 확대 About Nike",
-      "source": "About Nike",
-      "date": "Mon, 23 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WaWtzN0pXZlBSSE9hcWdXVUNHajkzbktfcmxxaTZsdWJMazFJYUhzSTdkUk5fX2gtV0h6NXEtdUNCMzdGZkszOFpseW5sMlJKLWF6NnU4R0xyZ05LUVE?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "COMPETITOR",
-      "title": "신한카드·마스터카드 뭉쳤다… '아디다스' 첫 제휴 상품 출시 - 머니투데이 - 머니투데이",
-      "summary": "신한카드·마스터카드 뭉쳤다… '아디다스' 첫 제휴 상품 출시 - 머니투데이 머니투데이",
-      "source": "머니투데이",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFcURCSXJKRUJLUE0wVmJRTzBXSTB1ODVMbTdCeDdQRmtENlBuUkNLWnFKc19qUUdRcGNvYURPaGlVcjdVZ1FmWUx6dEtwTEItRl9wVHZoZkJSc2pwUi1mclc2Y1Q3NW1TUTlBdkR4NVo2MVVYYmg0QtIBfkFVX3lxTE9KNXhCVTI2SG9pSldmMVd6WV9YOFh5d1J4VGNCanhXdVQ0VkRvUGc0bXQ4RnZZVmh4YlFVVkJUYVJwLWtQeC12OFBqcVVZeFFGaE1xZjR1UGs1UWpjSlVVanlMRzRTVjViSDk0UWoydk5OaFFUVmFRSFp4NTdpZw?oc=5",
-      "image": ""
-    },
-    {
-      "cat": "COMPETITOR",
-      "title": "[포토]아디다스코리아-KUSF가 함께한 'ONE TEAM 스페셜 챌린지' - 이데일리",
-      "summary": "[포토]아디다스코리아-KUSF가 함께한 'ONE TEAM 스페셜 챌린지' 이데일리",
+      "title": "나이키, 무디스 신용등급 ‘A3’로 하향…실적 회복 지연·현금흐름 악화 우려 - 이데일리",
+      "summary": "나이키, 무디스 신용등급 ‘A3’로 하향…실적 회복 지연·현금흐름 악화 우려 이데일리",
       "source": "이데일리",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUZOdmllX2djRGdxR2d3UjE5d0o2Um00Wl95ckUyYUdFX0p3UGJCbGs5bk9xbU5IR0k0eFQtM0xGU2dPbXRJSGZoZ3VjRmVvQzNmTTlwMndjbk9iSktfa25zYmNrbF9fcVh5RmZFOTlRNjBseklqaVcySUxPZjhkTQ?oc=5",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXJaa25jd2JLVzEzcEU1RjVFM1J1dk9PakdlVFRrU0dBdXF3STB1ZGM1VXQtZVhydXRVVjhxV2FBZWVnU2F1N3dDSmZDX3lLRUlwc01QNTgyWDQ1QlZOdUw1NUd0M2hGMVlOcnhTYVZySmlJYVVCb180NWxlTkZyOQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "[사진]나이키 모스트 원티드, '경쟁' - OSEN",
+      "summary": "[사진]나이키 모스트 원티드, '경쟁' OSEN",
+      "source": "OSEN",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sczZGSDFHOUVtcTk0V3dNS0Q4NldCOS1PTzFuMk5ZRjdUMUhjTXNBWDFGLVdVVzNMemVOTkpZMFhPSFZPcTU1QVZJdkxTMlR4b0RfRQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "연말 커플룩, 신발로 완성한다… ABC마트, 나이키 에어맥스 엑시 화보 공개 - 뉴스탭",
+      "summary": "연말 커플룩, 신발로 완성한다… ABC마트, 나이키 에어맥스 엑시 화보 공개 뉴스탭",
+      "source": "뉴스탭",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGTXdIOFo3cHdzYkFuMkZjb0NYQXRMWjlOU3RneG5FX25FV3dsOVg4VHU4TVoyY2xFN3NqR0lKMjhMWWFpdDRFejBhUm5COE90cjZGU0QyWFR4RVU1UFdLSUxfc2FhZ0RlR1cyRA?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "독일 축구 날벼락 \"아디다스 돌려달라\"…나이키 첫 유니폼에 역풍 \"당장 계약 취소해\" 역대 최악 혹평 싸늘 - SPOTV NEWS",
+      "summary": "독일 축구 날벼락 \"아디다스 돌려달라\"…나이키 첫 유니폼에 역풍 \"당장 계약 취소해\" 역대 최악 혹평 싸늘 SPOTV NEWS",
+      "source": "SPOTV NEWS",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ESUhSMWR6OGZJU0lYcnNfSGFjWjIyRUg4aDFRTFlzX3NuaHJPRGJJcDhEWGk0OWJqWXFyelZFRkh5d1dwWC1Ka2s3cXhhRU1rNml5aERSSlNxTGo2UFc4S1VWNzRXeWRkV0R2b2RfV3E?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "ABC마트, 나이키 '에어맥스 엑시' 연말 커플룩 화보 공개 - 브레이크뉴스",
+      "summary": "ABC마트, 나이키 '에어맥스 엑시' 연말 커플룩 화보 공개 브레이크뉴스",
+      "source": "브레이크뉴스",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nZ29xdG1LcDRkZzF2X3JtdnR0WTh0SVpZRlpoSVlnT183Uno5US10Q0Jramp5M2hRMmtBQmhaQzg3NUJZTnhQbQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "프리 더 유스(Free the Youth), 유광 에나멜 가죽과 이리데슨트 패널로 에어 조던 3 레트로 재해석 - Hypebeast.KR",
+      "summary": "프리 더 유스(Free the Youth), 유광 에나멜 가죽과 이리데슨트 패널로 에어 조던 3 레트로 재해석 Hypebeast.KR",
+      "source": "Hypebeast.KR",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUWRIRTVPbW9WUHNVZ0QweXM3eXVROWxSZ0NWaDRPc2NVdkhveGM1Ylh4TXExQWxfajRVSG1pSkNOc1QxcDVnbzVJOUx6SzZ3bFc5UkRmMlFiMUFERm5yRGJiSkFOYXZnaFRQSVlULWFTc25GM0hvQjl1cmFwMm8wNTBNaGJ2RllDWThNZVBIRzg5eUdwbVlBR2wxQW1zOUtGSWc?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키, 신용등급 강등 여파로 3%대 하락 마감 - شبكة تواصل الإخبارية",
+      "summary": "나이키, 신용등급 강등 여파로 3%대 하락 마감 شبكة تواصل الإخبارية",
+      "source": "شبكة تواصل الإخبارية",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBGTkNFYmJWX2hKbDhKendpTEVkUHQxRmNhazFCcEVJN2l6cGlrOFROOEgwTFZrWFVKR0JsTVlqdDhVaGRhSWUwRXN2NUt3LU9PYUZR?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "키움 히어로즈, 나이키와 14년 동행 마무리 - 아시아뉴스통신",
+      "summary": "키움 히어로즈, 나이키와 14년 동행 마무리 아시아뉴스통신",
+      "source": "아시아뉴스통신",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54OEJUVHBJaXFQajVHcjd3b2FKakhzV1BJejZLVTVscEc3U0ZuYlE3YzcybC10WW10NWRma2hScjA4ZTlvNWREdTl4TUNTYVRTTmVGVkNWdndwSlV2RTBDMm1SNkpGdUlWLVpOUUx1WXd4ZmFY?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "MARKET",
+      "title": "美 블랙프라이데이 매출 5.8%↑…큰 폭 할인에도 나이키·룰루레몬은 고전｜Global Money Club - 중앙일보",
+      "summary": "美 블랙프라이데이 매출 5.8%↑…큰 폭 할인에도 나이키·룰루레몬은 고전｜Global Money Club 중앙일보",
+      "source": "중앙일보",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KMkItaENKX2xLLTl4VXNZMlpmRERyOXd2bnpNVFUwT0VHTlBTZllPbmRMYXphNHYtQTZ1aFFvako5eXZpVzdsRndSNmZwbDJndVp0XzJ0VUdwV1U?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "출시 당일 완판되더니…헬리녹스·나이키, 한정판 아웃도어 체어 출시 - 지피코리아",
+      "summary": "출시 당일 완판되더니…헬리녹스·나이키, 한정판 아웃도어 체어 출시 지피코리아",
+      "source": "지피코리아",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcVR0cEU1X2d2dm81Y21lMXdzaThPMXhzbFRaVHdtVURzLUMtUHY2QWx4dW80MDZ3d0hkTWhGaG5KczA3Y3JSQ0tWUDZ4LUJ6Y1BvN0N5ejdKdV8yOGpNZlU4NHdYLUM1bmfSAW5BVV95cUxQV1B1S2xwcHUyMzBxNExlWndMeWY0b0p4cUFlN3ZnUEhoODE0YkpnTk1YQ3ltdVJuWjdLaDUxRzZWSmRKY3Nsb05nSEVESk1waFNRV3FTSVpWaloxYXlrV3pJZ0dsN1dmUElWWUo2dw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "헬리녹스X나이키 ACG, ‘체어원 차모 카모’ 韓단독 출시 - 싱글리스트",
+      "summary": "헬리녹스X나이키 ACG, ‘체어원 차모 카모’ 韓단독 출시 싱글리스트",
+      "source": "싱글리스트",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fM0dQRlJnQWFkQkhGX1p4Z1RGX19URUE1S0tMLXBwR3NFU2JtUllzb1hmNTdvVDdxR3dQQnRmczNnblNwZWdNM1BzYVR1ZjZDVWwtd2FOcnYwTXBQVlRMRFQ3dVYzdw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "MARKET",
+      "title": "나이키 주가 45% 하락…17일 실적 발표 시험대 - 더페어",
+      "summary": "나이키 주가 45% 하락…17일 실적 발표 시험대 더페어",
+      "source": "더페어",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iU2hPcHFLQUNUcnpKWG5IRzNHajN6WlotWlJ4N1NuTENkLVpiWmd5MkZfTG9JXzJzR1NlNlh4Y3hpdm1GWXljc01lcm1jOF9JWjR2QVBjdmhpYVFNakJ4cnVfOGJ3VGdEVUJHWThxcWHSAXRBVV95cUxOamxnNTJfWTdobG01ZlFEZjN0V0tnV242cFU0XzJ4UVVTblZaS19JeHZjalVpb0tKcGE3V1RhRUgzajI3anBoUmpLS0pnYTFWQ2tCUVJ0RWZQaU9pSVF1NWI1QjkyWmo4cE9GUmRLVk1hTlU2Yg?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "오마하의 현인은 왜 나이키 대신 러닝화를 품었나 - 헤럴드경제",
+      "summary": "오마하의 현인은 왜 나이키 대신 러닝화를 품었나 헤럴드경제",
+      "source": "헤럴드경제",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZjdad3JyU1Bndkt0UFZKOWU4OE42QW9CNVFjdGZvUVV5T18xcTh6U3V6SDdheG5jemU4T0lBNEhzTjRvaWNBWmlUTUVZUmM0aWl4NC1n?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "14년 만에 나이키 유니폼 벗는다…키움, 6일 목동서 ‘땡큐, 나이키’ 팝업스토어 운영 - 스포츠서울",
+      "summary": "14년 만에 나이키 유니폼 벗는다…키움, 6일 목동서 ‘땡큐, 나이키’ 팝업스토어 운영 스포츠서울",
+      "source": "스포츠서울",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iXzdtb2RDR0pqN2wxakptanhmU0VhYm5SSXFTQjZITVJnMURvaVRkaDZEem9iUkpXVkZYdVJUalh4OVloenMzbDhEaXp0OXhKTGYzSE5pSWE?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "헬리녹스·나이키 ACG, 한정판 ‘체어원’ 국내 단독 출시…샤모니 산악 패턴 적용 - 나눔경제뉴스",
+      "summary": "헬리녹스·나이키 ACG, 한정판 ‘체어원’ 국내 단독 출시…샤모니 산악 패턴 적용 나눔경제뉴스",
+      "source": "나눔경제뉴스",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53TkNCTEsyeTV3M2hJOTYtV01fWjJuV2NWNHF1ank1Zmo5eDNVTmhiQmZna2pzN2RpWExRamwtOEQ3cG9qMF92cEhkWW5pWnhycVdUN1dhRHVFMDBpam1iMGNVTFZvbDNkWENvcw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "MARKET",
+      "title": "15억 유로 규모의 세금 소송에도 불구하고, 나이키(NKE) 주가는 이미 충분히 하락했을까? - Simply Wall St",
+      "summary": "15억 유로 규모의 세금 소송에도 불구하고, 나이키(NKE) 주가는 이미 충분히 하락했을까? Simply Wall St",
+      "source": "Simply Wall St",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFRsbEJmTTQ4ZnRoR29FTVNVb1J1RnAwRTNIaXFjSVFIaTNpVU1XOU9GVjRxSUVUQWtmWjQ4YTlCc1RxYjNoSzFFVkptUzlqZEVNMlVFbEhrNHI2c0ZIMHdGRkpFdUJ3OFR5czJManFZc1QzTUxQcFZqTHgxc2ZKSTFZSU52U3RYa3MyQmg4RzJPTHNsNl8w0gGXAUFVX3lxTFBQVGxsQmZNNDhmdGhHb0VNU1VvUnVGcDBFM0hpcWNJUUhpM2lVTVc5T0ZWNHFJRVRBa2ZaNDhhOUJzVHFiM2hLMUVWSm1TOWpkRU0yVUVsSGs0cjZzRkgwd0ZGSkV1Qnc4VHlzMkxqcVlzVDNNTFBwVmpMeDFzZkpJMVlJTnZTdFhrczJCaDhHMk9Mc2w2XzA?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "MARKET",
+      "title": "저점 부근에서 매도 압력이 거세지며 나이키 주가 하락세 지속 - Traders Union",
+      "summary": "저점 부근에서 매도 압력이 거세지며 나이키 주가 하락세 지속 Traders Union",
+      "source": "Traders Union",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaG9GT09OVWJ4ZE5OdVd6VExOcVpkYkNJdHVkNWlpeFBINi1SRXBrME9rX0k2UEdaOEFvNWcxY2tIU3ROU1RROXN3dDZ6UmhZLUJxY1FTRmNSX0VuWUhmQWNHc1oxek5FUDZvTG92SkFoNHU1SzI5SHk0OW9oRld5ZkQ5NFFadzVZaFYxS2tfVE85UDA?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up? - TIKR.com",
+      "summary": "Nike Is Down 14% in a Month After Warning of a “Challenging Year Financially.” Time to Sell, or Load Up? TIKR.com",
+      "source": "TIKR.com",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNy0waXJuak5TaS1HeUxrcFZpcmprSXJmNzczOVlmQVNkMlhoWnl6Vnl0a0hpaHA3dnZVTVdZeVpaRmY1bm43NFRPRi1wam1WNlpnc21ub2FRQ0VWT0RzaXIxSXhQRXhOX3ZTTWgzWThHci1vM3gwX3l1ZW4xVzczMTV5R3d1LWNRWFBwMjJNTlE5ekhiZ0FTTlVOTlZkdFlEQzFubkRaY1ZmM2NyREVQQVduVjE1WjY2UzQxQ3pNS3J6Rm82dXc?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "A 67-Year-Old With $1,250,000 in Nike, Clorox and Kimberly-Clark Collects $4,774 a Month in Dividends. How Safe Is Each Check? - TIKR.com",
+      "summary": "A 67-Year-Old With $1,250,000 in Nike, Clorox and Kimberly-Clark Collects $4,774 a Month in Dividends. How Safe Is Each Check? TIKR.com",
+      "source": "TIKR.com",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOTlXRThfQWFWY25mdGxRWXNBdDhZemxFUXZRT1lBeFZiRlU1eUh6SlQ5bVVxSHlxVGs0ZXpydkVJdDV6NjdGa0JHS28xT1ZYSUowYkNydGNveTdfM2s3UDdEUmhiSlRsTTVFeFFyYTZKdmpOekZfM3BLdHFScFJva3JMbEIyZTdVOTBEbk45Ym9CS1JkaWhTRmFfVDRNU3pzSnF6bm5rcjdIUzIxNzNmbm1FOVhRbzNPamx4XzhNUHdzUUFpOU5QOGhUU2Qxb0xveWxCYnBDdlRPZ0JNZ21EZkZ3TG9rQUU0enJwUVBqekRIQQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "Nike’s CFO Expects a “$7 Billion Reduction” in Four Big Franchises. Is the Drag Nearly Over? - TIKR.com",
+      "summary": "Nike’s CFO Expects a “$7 Billion Reduction” in Four Big Franchises. Is the Drag Nearly Over? TIKR.com",
+      "source": "TIKR.com",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcWdPOV9BVkRGUE1GdEQxa05lU0pDVXBORjQ4UjNsYlVNbHhhdmV1NnVUNzJtYUY2b1Etc0tLTnA3M1FlMm1TNDM4eTI5QjdKZGpFWkRwZXAtM1RtQ2pHVFhBVlZjM0tLTjRYc1FrMXpFQTlJYmpqRHQ2WXY2TnN5bXZENFdUNlJ5LWZ6S1NIM01US3ZBTG9EQWh0LXg5TlRiTkpfZHpuc2dMY0hybFkxZGVDTnBHdlU?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "“Absolutely Not”: Lutnick Says Zero-Tariff Deal with Vietnam DOA. That’s a Big Problem for Nike - TIKR.com",
+      "summary": "“Absolutely Not”: Lutnick Says Zero-Tariff Deal with Vietnam DOA. That’s a Big Problem for Nike TIKR.com",
+      "source": "TIKR.com",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN01lbFpSNy1CblZ4aWZ6VmotSG96Qy1LRkJ6SmxRMHRkbFFnVXJna0kzSEx4M0lRZjBJS01GazQzWGlVQjYzNXVEX0VOeE9Ka3FtRGFiQ296bnBrSVE0Nmp5LUZ6VzlSbk92NzVURnBJNXVhdlpteWE0dF9Od1MtTkNZNElUTV9MeUhfOE1hQWVNOWJnc0NrNURuOHRIMVNqSTdtcFdrNWM2VllvcnVlcjVYR3ZjSHFZelJJ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "A 65-Year-Old With $350,000 in Prudential, Agree Realty and Nike Collects $1,341 a Month in Dividends. How Safe Is Each Check? - TIKR.com",
+      "summary": "A 65-Year-Old With $350,000 in Prudential, Agree Realty and Nike Collects $1,341 a Month in Dividends. How Safe Is Each Check? TIKR.com",
+      "source": "TIKR.com",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmVfamttRXk0c1YtTF9Wc0tRRHgyNzFLUG92VGFJNzRVRVZyOEpoX0cwMXdGcndNcmVDSDJVSHhPYzAyOTJjUHNya19Xa2s3OWhvTHRXYTdqZENOUko1R1J1eTZraWZPbDNhYWpNMW54NWdIaVhlY2NuZFV0TmlqX3V5T1I1cnNsQ2dVbUJCdU0zQVZ0SXFvS1V0a3VSQVNMdGw3TW05OFdqU3JOT011c0RRbGpWMjlxZURqalo5Rmk2ZkNYSmE3a25wZmFoV1NNMUFlb1NaQnVQSTFJb2xFVWphTQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키 ACG 협업 두 번째 제품…헬리녹스, 산악 카모 패턴 입힌 체어원 (re) 선봬 - 위키트리",
+      "summary": "나이키 ACG 협업 두 번째 제품…헬리녹스, 산악 카모 패턴 입힌 체어원 (re) 선봬 위키트리",
+      "source": "위키트리",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HTl80cFF2TzN0TFFzSlVtUnRiMEdPc1pnMEZnRUlXLXFpMkU1UU9XbmJjZTRlMHIxU0h1UlBnX0VQV1VfY0gxSWhueENrdDRNUkoyRk9B?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "무디스, 나이키 신용등급 A3로 강등…2029회계연도까지 배당 후 FCF 연간 8~12억 달러 적자 전망 - FinanceFeeds",
+      "summary": "무디스, 나이키 신용등급 A3로 강등…2029회계연도까지 배당 후 FCF 연간 8~12억 달러 적자 전망 FinanceFeeds",
+      "source": "FinanceFeeds",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzVlI4TmpEcHpPMlZLMFBsZjd2Si11a0NXNy1hNXYzQ3ZwVHBpcDFXNGpPZXQtdU5xNTlfLTZzU3kwU1EwNlExRm9iNTNRWWlZT09aemFvaU9KbDBOcG9wQ1otR2JDUncyc0JENHJvdXFQTjEweFE?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키 ACG 라바 플로우 써마 핏 ADV 패딩 자켓 HJ3736-025 - 판다랭크",
+      "summary": "나이키 ACG 라바 플로우 써마 핏 ADV 패딩 자켓 HJ3736-025 판다랭크",
+      "source": "판다랭크",
+      "date": "Thu, 03 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5VQWpMeTNUcGljajRaMTFyZndFSVdJODNFaWx4clNxaWJzQkw0TlRrdkswc21XY2VnLWFySWxXM0gxeS1wOEpB?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키 후드집업 플리스 기모 후드티 집업 자켓 CW6887-063 - 판다랭크",
+      "summary": "나이키 후드집업 플리스 기모 후드티 집업 자켓 CW6887-063 판다랭크",
+      "source": "판다랭크",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1MSTU4SmVXZVEzamNDenZZMGhaRUczVnl5VnJRV0ZMR1JhMnNESTl1UGVXZFV3WnJUeHpQQmJHREgzZTNxczJZ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "나이키, 무디스 신용등급 A3로 하향…부정적 전망 유지 - 토큰포스트",
+      "summary": "나이키, 무디스 신용등급 A3로 하향…부정적 전망 유지 토큰포스트",
+      "source": "토큰포스트",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPVktGODIzRGxfS005cEM1QS1KclFGNnRORy1VYnNJVXFUMGdPSHVGcGEtVU9Hb1NEZDAwVDR3Q09FWFo2V1g2VWIwM2QxMUJ2eGJlaWxn0gFbQVVfeXFMTkpyM3ZfQmJqN1QwQmJUSzB2bHYtc29xelFXOExmVjVNbWN4MF8weXlOSmJYRWtaaXhmNlhDeE5rT1R1NU5uSFhnbHNTNXdUbGxaT1NRQVktNUhIMA?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "ABC마트, ‘나이키 에어맥스 엑시’ 커플 스타일링 화보 공개... 연말 데이트룩 제안 - web.insight.co.kr",
+      "summary": "ABC마트, ‘나이키 에어맥스 엑시’ 커플 스타일링 화보 공개... 연말 데이트룩 제안 web.insight.co.kr",
+      "source": "web.insight.co.kr",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1CY29jNS0wOGdQckIxWFRyX1FNM21RSEJldzJYZ0JaV0c3ejI1Y2dMT0tSYXFPRlR6MjVORG56S2VJODZzOU1ieU9SQzJYUQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "SPORTS",
+      "title": "나이키 스포츠탑 - 네이트",
+      "summary": "나이키 스포츠탑 네이트",
+      "source": "네이트",
+      "date": "Sat, 05 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rNUtMalpjemRMNFRXMENtV1lFOXl5bDR2ODVZRnJQdnJ4aUpwM3Y5bFVkRHpfejk2U1FZUGJ1aWJESFFwUzI4cWdQSlI?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "PRODUCT",
+      "title": "“조던 한정판 봤습니까”…CCTV가 못잡은 강남 키즈 칼부림 - 중앙일보",
+      "summary": "“조던 한정판 봤습니까”…CCTV가 못잡은 강남 키즈 칼부림 중앙일보",
+      "source": "중앙일보",
+      "date": "Sun, 06 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40NG1Jak1fdTJHNEVYWlVjOGF0OUpRMzd6OWVkaXREaGdTY0d2Um9abzROSmNDUGcwUUxKODNNZGxISUotTzhidlhDVjBBNHY1Tmw3SlZB?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "BRAND",
+      "title": "키움, 나이키와 14년 동행 마침표→감사 차원 '할인' 팝업스토어 연다 \"곧 새 스폰서 선정할 것\" - 스타뉴스",
+      "summary": "키움, 나이키와 14년 동행 마침표→감사 차원 '할인' 팝업스토어 연다 \"곧 새 스폰서 선정할 것\" 스타뉴스",
+      "source": "스타뉴스",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwRkpfazl0TkJGQzVadDNGc2J6b1lwLWxDNjV0MFVNZHB4OHlaRmg0dl9ZcUNWcnhVUDNnZnZCdlZqc3NDbW5Xd0FYa1NDWHFQWkxvT0lhV3Z6bGVhVzNrd1FJSmZzSlVESDRvRzc2MHc5d3Q5Qmc?oc=5",
       "image": ""
     },
     {
       "cat": "COMPETITOR",
-      "title": "[게시판] 신한카드, 아디다스 첫 글로벌 제휴카드 출시 - 연합뉴스",
-      "summary": "[게시판] 신한카드, 아디다스 첫 글로벌 제휴카드 출시 연합뉴스",
-      "source": "연합뉴스",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16UF9mWU9QUi12eHFfcXp1QXE5R2c0QjRES1pUUmR0S0FsbFJfY09VcWh4VHpvVTlQU2hrWW42WEVrNHBFY09fYVVTZV8zOFZMdHRCeWJ0d0NUYVnSAWBBVV95cUxQU3h1eEQxSllLMVlJenJESTlCZV9JNkhOb0pKY1pmRG5yRVpjLXlDTF96dWRHX0ZyWUI1WXdJS1AybTdQRFdSYnBrUEt3UjRXSTQ1di1xZnFUdmRXcVU4aG0?oc=5",
+      "title": "아디다스 삼바의 인기를 위협할 아름다운 스니커즈, ‘이 나라’ 한정 판매 - GQ Korea",
+      "summary": "아디다스 삼바의 인기를 위협할 아름다운 스니커즈, ‘이 나라’ 한정 판매 GQ Korea",
+      "source": "GQ Korea",
+      "date": "Wed, 02 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQaFFZazJVMThEQm1uSDRUZ1Y2anFHQTJLY29YMXNEdGVaUEdFcVFLUWVDSlFJWmVlcmR6TWhDWUFoWWpjZUJXelRHSUZmWnlEUGs3M3dXcXVjZjJpSHlBYV9sSWFmcmtVdGpnR2FKZlgwYmdRbWh1ZFhqYVM1WFpRQ1lKSFZ2a3E5MHBLaks1WHFTbUhhbVBRcTJ4WGNOclZQbkhjMWRNZTZxMnJjeDN4clU1Zl9MdWJTY2tqaHBQd0F5cG5fem80cl9IWEM4LXdqek4yNGJCaHNhTm9EeFl3UlluaFBnYTAxSVlwMXFYU2tnc09kdWE4XzYzVWxLb1BhMlNDVU4yZmZIX3V5RU14M2lHa0lhdlNYRXNvZC1acWpQRF9WUmI2SlQ1U2YtNi13SG1DX0lEa09kYkhJZk1aUW9hbVcwbnN1dC1UQkR4dWZPZw?oc=5",
       "image": ""
     },
     {
       "cat": "COMPETITOR",
-      "title": "신한카드, 아디다스 첫 글로벌 제휴카드 출시⋯아디다스 쇼핑 10% 할인 - 이투데이",
-      "summary": "신한카드, 아디다스 첫 글로벌 제휴카드 출시⋯아디다스 쇼핑 10% 할인 이투데이",
-      "source": "이투데이",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qSFZ6UTBUZEtsNGZPR0ZhaFVGTXhGZDNaSDlOak84WWtHaHN3dE8yUlVSNll3ZlhFTjZWcFE5UFU2NGZaZHd4NC1NalFBSmFVd0VtMQ?oc=5",
+      "title": "왜 아디다스는 로봇공장 문을 닫았을까...정확하고 빠른 로봇이 놓친 한 가지, 유연성 - 로봇신문",
+      "summary": "왜 아디다스는 로봇공장 문을 닫았을까...정확하고 빠른 로봇이 놓친 한 가지, 유연성 로봇신문",
+      "source": "로봇신문",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JeW4taWhzT29taFMzMm5BSzViTnpDb2x2MFdGUEZGLVhoZFZpcndvSW1ZaGxMYWgtQmxMNGRfZ1B2bFEtRi1rSkQwRS1kdFBXR04xRWVZMnpsN0ZFTklrMUFrSnVPZTZISzBueg?oc=5",
       "image": ""
     },
     {
       "cat": "COMPETITOR",
-      "title": "아디다스코리아- 한국대학스포츠협의회 ‘ONE TEAM 스페셜 챌린지’ 개최 - 뉴스핌",
-      "summary": "아디다스코리아- 한국대학스포츠협의회 ‘ONE TEAM 스페셜 챌린지’ 개최 뉴스핌",
-      "source": "뉴스핌",
-      "date": "Sun, 29 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mWDFPdy1XLUhxY2RKNzM2SmtiTHZKbGoyNVYwRE0weDgxQno2eFk1aFE0LVZjR3pqSXNfQmZYMVd2dzBZVDc5V3Ffa3JxMlNhQVU4WlhzbTI1SG5H?oc=5",
+      "title": "아디다스, 프리미엄 천연 가죽 축구화 ‘아디퓨어’ 출시 - 문화일보",
+      "summary": "아디다스, 프리미엄 천연 가죽 축구화 ‘아디퓨어’ 출시 문화일보",
+      "source": "문화일보",
+      "date": "Fri, 04 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qc3NOMTdvQ3Z5aTFWRndMdm14bG0zc0tQeDY0cG1SUDhWX1BFUEdfcDNrcTdYeHJudzdPc3E2RjJvVl9WODVEVkI2QmhBREdo?oc=5",
       "image": ""
     },
     {
       "cat": "COMPETITOR",
-      "title": "글로벌 최초 ‘아디다스 신한카드’ 공개…10% 할인 혜택 - 글로벌이코노믹",
-      "summary": "글로벌 최초 ‘아디다스 신한카드’ 공개…10% 할인 혜택 글로벌이코노믹",
-      "source": "글로벌이코노믹",
-      "date": "Tue, 24 Nov 2026",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOamszTFFfVmc2RUFSVWlfbTBiYXlBVmdTRUtCZzV1VUtHVHNKajJUbmI5US1JV2t0MzdycFgzNFB3Qm1MY2U1c09NRXRpWVQxdDV0aHZkMXo5Z2l2T1R2a1BON0hkNDNrSjd1VWgxaXRzc0d5M1pDTUNxMk9XNkpMNXNiOVc?oc=5",
+      "title": "아디다스, 발달장애 청소년·특수체육 전공 대학생 '원팀' 농구대회 - 뉴시스",
+      "summary": "아디다스, 발달장애 청소년·특수체육 전공 대학생 '원팀' 농구대회 뉴시스",
+      "source": "뉴시스",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aWWxuY0Y2a1EtaDlmeVBzZW1LNlV0QnQxN3lwRkZKNG84WGgwLUt5aDB5Nm94eGR0eDljVHhpZm5GMlVDNktSeEk2RTVUeVFqUkZtdjNVRXZTYnR2RVhGddIBeEFVX3lxTE4xTS1PRzdmR2tZVjFjU3RVa3NIdFk5NzZIV1NnT2t2RTh2RFlOQTdMdjlWbWVkcFVoZnZ5azc0V0s0MV9PcDluOE5GOExUOWU5eE41R1Nua0F1cHZpY0Zia2dLMWx5X0M3eWFwbDBMNjNJVi1JYkNDdw?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "COMPETITOR",
+      "title": "별 중의 별? 슈퍼 루키? 'K리그 대표 지표'는 어떨까, 아디다스 포인트로 본 2026시즌 K리그 MVP-영플레이어상 경쟁 - 스포츠조선",
+      "summary": "별 중의 별? 슈퍼 루키? 'K리그 대표 지표'는 어떨까, 아디다스 포인트로 본 2026시즌 K리그 MVP-영플레이어상 경쟁 스포츠조선",
+      "source": "스포츠조선",
+      "date": "Tue, 01 Dec 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wTFAySHBBWnEtZl9fWTlpRHVRZTE0YXdCUW5SNXh6Tk5Fdmk0OFQtcEJMV0ZEQnZnMC1YTFBZdWhXd2FBRW1OOUE5TWRsWEtTUlBiUmdlUURCUVZrWlJWSGtnTV9SMTJjQlowcGhlZ19ubDJXMmp6LWQtMHpEQQ?oc=5",
+      "image": ""
+    },
+    {
+      "cat": "COMPETITOR",
+      "title": "라프 시몬스 x 아디다스 ‘스탠 스미스’ 발매 예정 - 아이즈매거진 | eyesmag",
+      "summary": "라프 시몬스 x 아디다스 ‘스탠 스미스’ 발매 예정 아이즈매거진 | eyesmag",
+      "source": "아이즈매거진 | eyesmag",
+      "date": "Mon, 30 Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyNG9vTUdCUmNFcHMwQVExQ0NtOUxvaVFENWM1NkxWSDJ6WUZuc05IOVotMG5udXYxVkFGZU56UXl6MWxnZTNJbnhPMXJHSlAwVUtpYkNxSExuMG1DR2NiTVk5TmpYSzdRZWlRT2xqWTBFS3V0NHhyMjM2eHU?oc=5",
       "image": ""
     }
   ]
