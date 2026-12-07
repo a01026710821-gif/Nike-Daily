@@ -2,7 +2,7 @@ name: Update NIKE Weekly News & Send Email
 
 on:
   schedule:
-         - cron: '0 18 * * 0' # 매주 월요일 03:00 KST
+        - cron: '0 18 * * 0' # 매주 월요일 03:00 KST
   workflow_dispatch:
     inputs:
       send_email:
@@ -181,18 +181,39 @@ jobs:
 
 
           LEDGER = Path('.newsletter/delivery.json')
+          LEDGER_BRANCH = 'newsletter-delivery-state'
+          LEDGER_REF = 'refs/heads/' + LEDGER_BRANCH
+          ledger_head = None
 
 
-          def git(*args):
-              subprocess.run(['git', *args], check=True)
+          def git(*args, input=None):
+              return subprocess.run(['git', *args], input=input, text=True,
+                                    stdout=subprocess.PIPE, check=True).stdout.strip()
 
 
           def load_ledger(edition):
-              # A queued/re-run job may have checked out an older commit.
-              git('pull', '--rebase', 'origin', 'main')
-              if not LEDGER.exists():
-                  return {}
-              state = json.loads(LEDGER.read_text(encoding='utf-8'))
+              global ledger_head
+              remote = subprocess.run(['git', 'ls-remote', '--exit-code', 'origin', LEDGER_REF],
+                                      text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+              if remote.returncode == 0:
+                  git('fetch', '--no-tags', 'origin', LEDGER_REF)
+                  ledger_head = git('rev-parse', 'FETCH_HEAD')
+                  raw = git('show', ledger_head + ':delivery.json')
+                  print('Delivery records loaded from dedicated state branch.')
+              elif remote.returncode == 2:
+                  # First use: preserve the latest records written by the previous workflow.
+                  git('fetch', '--no-tags', 'origin', 'refs/heads/main')
+                  main_head = git('rev-parse', 'FETCH_HEAD')
+                  paths = git('ls-tree', '--name-only', main_head, '--', str(LEDGER))
+                  ledger_head = None
+                  if not paths:
+                      print('No previous delivery records; starting new ledger.')
+                      return {}
+                  raw = git('show', main_head + ':' + str(LEDGER))
+                  print('Migrating existing main delivery records; sent recipients stay excluded.')
+              else:
+                  raise RuntimeError('Cannot read remote delivery state; no email sent')
+              state = json.loads(raw)
               if (not isinstance(state, dict) or not isinstance(state.get('edition'), str)
                       or not isinstance(state.get('recipients'), dict)
                       or any(v not in ('sent', 'pending') for v in state['recipients'].values())):
@@ -203,14 +224,21 @@ jobs:
 
 
           def save_ledger(edition, records):
-              LEDGER.parent.mkdir(parents=True, exist_ok=True)
-              LEDGER.write_text(json.dumps({'edition': edition, 'recipients': records},
-                                           sort_keys=True, indent=2) + '\n', encoding='utf-8')
-              git('add', '--', str(LEDGER))
-              git('commit', '-m', 'Record NIKE WEEKLY delivery', '--', str(LEDGER))
-              # No force push: if another writer moved main, stop and preserve the last
-              # confirmed remote state. A pending entry must be on origin before SMTP.
-              git('push', 'origin', 'HEAD:refs/heads/main')
+              global ledger_head
+              raw = json.dumps({'edition': edition, 'recipients': records},
+                               sort_keys=True, indent=2) + '\n'
+              blob = git('hash-object', '-w', '--stdin', input=raw)
+              tree = git('mktree', input='100644 blob ' + blob + '\tdelivery.json\n')
+              args = ['commit-tree', tree]
+              if ledger_head:
+                  args.extend(['-p', ledger_head])
+              commit = git(*args, input='Record NIKE WEEKLY delivery\n')
+              # Compare-and-swap: refuse concurrent changes, including first-creation races.
+              # A pending entry must be confirmed on origin BEFORE SMTP is attempted.
+              expected = ledger_head or ''
+              git('push', '--force-with-lease=' + LEDGER_REF + ':' + expected,
+                  'origin', commit + ':' + LEDGER_REF)
+              ledger_head = commit
 
 
           def main():
